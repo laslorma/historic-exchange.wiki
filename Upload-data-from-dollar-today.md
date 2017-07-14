@@ -10,7 +10,8 @@
 ## Importar
 ### H2
 ```
-INSERT INTO EXCHANGE_RATE SELECT * FROM CSVREAD('/Users/poolebu/Desktop/ErnestoLab/venezuelaApp/historic-exchange/DB/dolarToday.csv');```
+INSERT INTO EXCHANGE_RATE SELECT * FROM CSVREAD('/Users/poolebu/Desktop/ErnestoLab/venezuelaApp/historic-exchange/DB/dolarToday.csv');
+```
 
 ### Mysql
 ```
