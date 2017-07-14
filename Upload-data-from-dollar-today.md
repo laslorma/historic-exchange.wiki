@@ -8,5 +8,11 @@
 * Cambiar Columna de DolarToday a: CONVERSIONVALUE
 
 ## Importar
-
+### H2
 `INSERT INTO EXCHANGE_RATE SELECT * FROM CSVREAD('/Users/poolebu/Desktop/ErnestoLab/venezuelaApp/historic-exchange/DB/dolarToday.csv');`
+
+### Mysql
+LOAD DATA INFILE '/home/development/production/historic-exchange/DB/dolarToday2da.csv' INTO TABLE exchange_rate
+  FIELDS TERMINATED BY ','
+  LINES TERMINATED BY '\n'
+  IGNORE 1 LINES;
