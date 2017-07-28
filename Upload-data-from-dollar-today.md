@@ -30,15 +30,14 @@ Editar
 
 Agregar
 
-``
+```
 [mysqld]
 secure-file-priv = ""
-``
+```
 Para permitir correr 
-``
-LOAD DATA INFILE '/home/ernesto/historic-exchange/DB/exchange_rate.mssql' INTO TABLE exchange_rate
+```
+LOAD DATA INFILE '/home/ernesto/historic-exchange/DB/dolarToday2da.csv' INTO TABLE exchange_rate
   FIELDS TERMINATED BY ','
   LINES TERMINATED BY '\n'
   IGNORE 1 LINES;
-
-``
+```
