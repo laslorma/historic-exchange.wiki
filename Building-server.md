@@ -46,3 +46,25 @@ https://www.digitalocean.com/community/tutorials/how-to-install-git-on-debian-8
 
 ## Mysql
 https://www.linode.com/docs/databases/mysql/how-to-install-mysql-on-debian-8
+
+## PhpMyAdmin
+
+## Nginx
+
+``
+ernesto@instance-3:/etc/nginx/sites-available/$ sudo emacs bolivar-historico.com 
+sudo ln -s ../sites-available/bolivar-historico.com .
+``
+``
+server {
+              listen          80;
+              server_name     bolivar-historico.com;
+              root             /home/ernesto/historic-exchange/target/bsrate-0.0.1-SNAPSHOT;
+location / {
+              proxy_set_header X-Forwarded-Host $host;
+              proxy_set_header X-Forwarded-Server $host;
+              proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+              proxy_pass http://127.0.0.1:8050/;
+}
+}
+``
