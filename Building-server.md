@@ -47,6 +47,25 @@ https://www.digitalocean.com/community/tutorials/how-to-install-git-on-debian-8
 ## Mysql
 https://www.linode.com/docs/databases/mysql/how-to-install-mysql-on-debian-8
 
+Editar 
+
+`sudo emacs /etc/mysql/my.cnf `
+
+Agregar
+
+``
+[mysqld]
+secure-file-priv = ""
+``
+Para permitir correr 
+``
+LOAD DATA INFILE '/home/ernesto/historic-exchange/DB/exchange_rate.mssql' INTO TABLE exchange_rate
+  FIELDS TERMINATED BY ','
+  LINES TERMINATED BY '\n'
+  IGNORE 1 LINES;
+
+``
+
 ## PhpMyAdmin
 Agregar bases de datos remotas en
 /Users/poolebu/Sites/phpmyadmin/config.inc.php
