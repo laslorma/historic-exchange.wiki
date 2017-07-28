@@ -1,8 +1,7 @@
 # Google Cloud Server
-NOTA: Usar debian 8 ! ya que debian 9 trae maria db en lugar de mysql y es un mayen hacerlo funcionar con jhipster
+NOTA: Usar debian 8 ! ya que debian 9 trae maria db en lugar de mysql y es un mayen hacerlo funcionar con jhipster, y trae otros errores además de eso.
 ## Docker
 https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#install-docker
-
 
 Docker compose
 ```
