@@ -48,6 +48,10 @@ https://www.digitalocean.com/community/tutorials/how-to-install-git-on-debian-8
 https://www.linode.com/docs/databases/mysql/how-to-install-mysql-on-debian-8
 
 ## PhpMyAdmin
+Agregar bases de datos remotas en
+/Users/poolebu/Sites/phpmyadmin/config.inc.php
+
+
 
 ## Nginx
 
