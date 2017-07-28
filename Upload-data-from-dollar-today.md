@@ -20,3 +20,25 @@ LOAD DATA INFILE '/home/development/production/historic-exchange/DB/dolarToday2d
   LINES TERMINATED BY '\n'
   IGNORE 1 LINES;
 ```
+
+En google cloud, hacer
+
+
+Editar 
+
+`sudo emacs /etc/mysql/my.cnf `
+
+Agregar
+
+``
+[mysqld]
+secure-file-priv = ""
+``
+Para permitir correr 
+``
+LOAD DATA INFILE '/home/ernesto/historic-exchange/DB/exchange_rate.mssql' INTO TABLE exchange_rate
+  FIELDS TERMINATED BY ','
+  LINES TERMINATED BY '\n'
+  IGNORE 1 LINES;
+
+``
