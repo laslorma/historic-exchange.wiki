@@ -17,15 +17,17 @@ chmod +x /usr/local/bin/docker-compose
 exit
 ```
 
-`` sudo apt-get install bzip2 ``
+``` 
+sudo apt-get install bzip2 
+```
 
 Test with sudo
 
-`` 
+```
 sudo docker-compose -f src/main/docker/mysql.yml up -d
 
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys C2518248EEA14886
-``
+```
 
 ## Java:
 https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-get-on-debian-8
@@ -53,18 +55,18 @@ Editar
 
 Agregar
 
-``
+```
 [mysqld]
 secure-file-priv = ""
-``
+```
 Para permitir correr 
-``
+```
 LOAD DATA INFILE '/home/ernesto/historic-exchange/DB/exchange_rate.mssql' INTO TABLE exchange_rate
   FIELDS TERMINATED BY ','
   LINES TERMINATED BY '\n'
   IGNORE 1 LINES;
 
-``
+```
 
 ## PhpMyAdmin
 Agregar bases de datos remotas en
