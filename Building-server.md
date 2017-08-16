@@ -30,6 +30,11 @@ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys C2518248EEA14886
 ```
 
 ## Java:
+### Manage Java
+
+```
+sudo update-alternatives --config java
+```
 https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-get-on-debian-8
 
 ## Node
