@@ -3,7 +3,7 @@
 * Bajar de dolar today sheet: https://dolartoday.com/historico-dolar/
 * Seleccionar celdas de fecha
 * Format -> Number -> Date
-* Format -> Number - > More formats -> More date and time format
+* Format -> Number - > More formats -> More date and time format y elegir format 2010-06-23
 * Cambiar columna de date a nombre en la tabla: JHI_DATE
 * Cambiar Columna de DolarToday a: CONVERSIONVALUE
 
