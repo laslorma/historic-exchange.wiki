@@ -7,6 +7,12 @@
 * Cambiar columna de date a nombre en la tabla: JHI_DATE
 * Cambiar Columna de DolarToday a: CONVERSIONVALUE
 
+Agregar las columnas vacias necesarias para que quede en este orden
+
+```
+ID,JHI_DATE,FROMCURRENCY,TOCURRENCY,CONVERSIONVALUE,SISTEMA,
+```
+
 ## Importar
 ### H2
 ```
