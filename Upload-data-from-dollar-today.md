@@ -1,6 +1,6 @@
 # Pasar valores de Dolar Today a H2 database.
 
-* Bajar de dolar today sheet
+* Bajar de dolar today sheet: https://dolartoday.com/historico-dolar/
 * Seleccionar celdas de fecha
 * Format -> Number -> Date
 * Format -> Number - > More formats -> More date and time format
